@@ -1,0 +1,17 @@
+Lista de Componentes:
+- Motor DC con Gearbox (x2)
+- ESP-32 con WI-FI (x1)
+- Driver Toshiba TB6612FNG (x1)
+- Bocina de 0,5 W y 8 ohm (x1)
+- DF Player (x1)
+- Servomotor SG90 (x1)
+- Sensor Ultrasónico HC-SR04 (x1)
+- Sensor Giroscopio/Acelerómetro MPU6050 (x1)
+- Regulador de Voltaje Step Down DC-DC LM2596 (x2)
+
+Otros componentes:
+- Mucho PLA para paredes y partes complejas
+- Acrílico para base
+- Cobre para placa PCB
+- Pelota de Poliestireno de 25mm de Diámetro
+- Pintura para figuras de Warhammer
